@@ -26,6 +26,10 @@ typed text, screenshots, recordings, and more.
 
 ---
 
+> [!IMPORTANT]
+> **Educational & Security Research Disclaimer**  
+> This project is developed strictly for educational purposes, defensive safety research, and authorized auditing. The developer (@n0xnull) does not condone or support unauthorized monitoring or malicious use. Users are solely responsible for complying with all applicable local, national, and international laws. See [`DISCLAIMER.md`](DISCLAIMER.md) for full terms.
+
 ## 🧩 The Problem
 
 Children today spend hours on social media, messaging apps, and online games —
